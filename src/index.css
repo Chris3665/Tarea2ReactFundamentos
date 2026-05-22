@@ -1,0 +1,46 @@
+:root {
+  font-family: Arial, sans-serif;
+}
+
+/* Primera Actividad */
+.color-box {
+  width: 200px; /* Tamaño solicitado en la rúbrica */
+  height: 200px;
+  margin: 20px auto;
+  border: 3px solid #333;
+  border-radius: 10px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 50px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid #999;
+}
+
+/* Segunda Actividad */
+.dog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Cuadrícula de 3 columnas */
+  gap: 15px;
+  padding: 20px;
+}
+
+.dog-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.loader {
+  width: 80px;
+  margin: 20px auto;
+}
